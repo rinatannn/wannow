@@ -3,6 +3,7 @@ ja:
     models:
       dog: "愛犬"
       post: "投稿"
+      user: "会員"
     attributes:
       dog:
         name: "愛犬の名前"
@@ -11,3 +12,8 @@ ja:
       post:
         title: "タイトル"
         body: "本文"
+      user:
+        name: "名前"
+        email_address: "メールアドレス"
+        password: "パスワード"
+        password_confirmation: "パスワード（確認）"

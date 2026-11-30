@@ -35,7 +35,7 @@
 <% end %>
 
 <p class="dog-run-search-clear">
-  <%= link_to "検索条件をクリア", dog_runs_path %>
+  <%= link_to "検索条件をクリア", dog_runs_path, class: "post-back-button" %>
 </p>
 
 </div>
@@ -58,9 +58,9 @@
   <% end %>
 <% else %>
   <% if params[:keyword].present? || params[:prefecture].present? || params[:indoor].present? %>
-    <p>検索条件に一致するドッグランが見つかりませんでした。</p>
+    <div class="dog-run-no-results"><strong>検索結果が見つかりませんでした</strong><p>検索条件を変えて、もう一度探してみてください。</p></div>
   <% else %>
-    <p>ドッグランはまだ登録されていません。</p>
+    <div class="dog-run-no-results"><strong>ドッグランはまだ登録されていません</strong><p>新しいドッグラン情報が登録されるまでお待ちください。</p></div>
   <% end %>
 <% end %>
 </div>

@@ -17,8 +17,8 @@
       <%= @user.email_address %>
     </p>
 
-    <%= link_to "会員情報を編集する", edit_user_path(@user) %>
+    <%= link_to "会員情報を編集する", edit_user_path(@user), class: "mypage-edit-button" %>
 
-    <%= button_to "退会する", user_path(@user), method: :delete %>
+    <%= button_to "退会する", user_path(@user), method: :delete, class: "mypage-withdraw-button", data: { turbo_confirm: "本当に退会しますか？" } %>
   <% end %>
 </div>

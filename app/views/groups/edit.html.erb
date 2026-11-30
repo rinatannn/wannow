@@ -1,0 +1,31 @@
+<div class="group-new-container">
+  <h1>グループ編集</h1>
+
+  <div class="group-new-card">
+    <%= form_with model: @group do |f| %>
+      <% if @group.errors.any? %>
+        <ul>
+          <% @group.errors.full_messages.each do |message| %>
+            <li><%= message %></li>
+          <% end %>
+        </ul>
+      <% end %>
+
+      <div class="group-new-field">
+        <%= f.label :name, "グループ名" %>
+        <%= f.text_field :name, required: true %>
+      </div>
+
+      <div class="group-new-field">
+        <%= f.label :description, "グループの説明・ルール" %>
+        <%= f.text_area :description, rows: 5 %>
+      </div>
+
+      <div class="group-new-actions">
+        <%= f.submit "変更を保存する" %>
+      </div>
+    <% end %>
+  </div>
+
+  <%= link_to "グループ詳細に戻る", group_path(@group), class: "group-edit-back-button" %>
+</div>

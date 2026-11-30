@@ -42,7 +42,7 @@ class DogRunsControllerTest < ActionDispatch::IntegrationTest
 
     assert_response :success
     assert_select "h2 a", text: @dog_run.name, count: 0
-    assert_select "p", text: "検索条件に一致するドッグランが見つかりませんでした。"
+    assert_select ".dog-run-no-results strong", text: "検索結果が見つかりませんでした"
   end
 
   test "都道府県で絞り込みできる" do
@@ -55,7 +55,7 @@ class DogRunsControllerTest < ActionDispatch::IntegrationTest
 
   assert_response :success
   assert_select "h2 a", text: @dog_run.name, count: 0
-  assert_select "p", text: "検索条件に一致するドッグランが見つかりませんでした。"
+  assert_select ".dog-run-no-results strong", text: "検索結果が見つかりませんでした"
 end
 
 test "屋内・屋外で絞り込みできる" do
@@ -70,7 +70,7 @@ test "屋内・屋外で絞り込みできる" do
 
   assert_response :success
   assert_select "h2 a", text: @dog_run.name, count: 0
-  assert_select "p", text: "検索条件に一致するドッグランが見つかりませんでした。"
+  assert_select ".dog-run-no-results strong", text: "検索結果が見つかりませんでした"
 end
 
 test "複数の条件を組み合わせて絞り込みできる" do
@@ -91,6 +91,6 @@ test "複数の条件を組み合わせて絞り込みできる" do
 
   assert_response :success
   assert_select "h2 a", text: @dog_run.name, count: 0
-  assert_select "p", text: "検索条件に一致するドッグランが見つかりませんでした。"
+  assert_select ".dog-run-no-results strong", text: "検索結果が見つかりませんでした"
 end
 end

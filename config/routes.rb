@@ -25,7 +25,7 @@ end
 end
 
   # グループ一覧・詳細・新規作成・参加申請
-  resources :groups, only: [ :index, :show, :new, :create ] do
+  resources :groups, only: [ :index, :show, :new, :create, :edit, :update ] do
   resource :group_membership, only: [ :create, :destroy ]
 
 
