@@ -16,7 +16,7 @@
   height: 320px;
   object-fit: cover;
   display: block;
-  margin: 40px auto 50px;
+  margin: 100px auto 50px;
 }
 
 /* Aboutページ全体のレイアウト */
@@ -3443,4 +3443,351 @@ header nav {
 /* マウスを乗せたとき */
 .user-card h2 a:hover {
   text-decoration: underline;
+}
+/* 新規投稿ページ全体 */
+.post-new {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+/* 新規投稿の見出し */
+.post-new h1 {
+  font-size: 28px;
+  color: #355e52;
+  margin-bottom: 28px;
+}
+
+/* 入力フォーム */
+.post-form-group {
+  margin-bottom: 24px;
+}
+
+.post-form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #355e52;
+  font-weight: bold;
+}
+
+.post-form-group input[type="text"],
+.post-form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 16px;
+  border: 1px solid #d5e2de;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.post-form-group textarea {
+  min-height: 180px;
+  resize: vertical;
+}
+
+/* 投稿ボタン */
+.post-form-actions input[type="submit"] {
+  background-color: #355e52;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* 投稿一覧に戻るリンク */
+.post-new a {
+  color: #355e52;
+  text-decoration: none;
+}
+
+.post-new a:hover {
+  text-decoration: underline;
+}
+
+/* 入力エラー */
+.post-errors {
+  color: #b33a3a;
+  margin-bottom: 20px;
+}
+
+/* 投稿一覧に戻るボタン */
+.post-back-button {
+  display: inline-block;
+  background-color: #355e52;
+  color: #ffffff !important;
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  margin-top: 12px;
+  font-size: 15px;
+  transition: background-color 0.2s;
+}
+
+.post-back-button:hover {
+  background-color: #28483f;
+  text-decoration: none;
+}
+
+/* 検索条件をクリアボタンの下線を消す */
+.post-back-button,
+.post-back-button:visited,
+.post-back-button:hover {
+  text-decoration: none !important;
+}
+
+/* ドッグラン検索結果なし */
+.dog-run-no-results {
+  background-color: #f2f7f4;
+  border: 1px solid #d5e2de;
+  border-radius: 12px;
+  padding: 28px 24px;
+  margin: 24px 0;
+  text-align: center;
+  color: #355e52;
+}
+
+.dog-run-no-results strong {
+  font-size: 18px;
+}
+
+.dog-run-no-results p {
+  margin: 10px 0 0;
+  font-size: 14px;
+  color: #64776f;
+}
+
+/* Aboutページの紹介エリア */
+.about-intro {
+  background: linear-gradient(135deg, #ffffff, #f2f7f4);
+  border: 1px solid #d5e2de;
+  border-radius: 20px;
+  padding: 40px 48px;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 16px rgba(53, 94, 82, 0.08);
+}
+
+/* 英字ラベル */
+.about-label {
+  color: #78988a;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+/* Aboutページのタイトル */
+.about-intro h1 {
+  color: #355e52;
+  font-size: 30px;
+  margin: 0 0 28px;
+}
+
+/* 紹介文 */
+.about-intro-content {
+  border-left: 4px solid #78988a;
+  padding-left: 24px;
+}
+
+.about-intro-content h2 {
+  color: #355e52;
+  font-size: 25px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.about-intro-content .about-subtitle {
+  color: #78988a;
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.about-intro-content p {
+  color: #52675e;
+  font-size: 18px;
+  line-height: 2;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+  .about-intro {
+    padding: 28px 22px;
+  }
+
+  .about-intro h1 {
+    font-size: 25px;
+  }
+
+  .about-intro-content h2 {
+    font-size: 21px;
+  }
+}
+
+/* WAN NOWでできることの見出し */
+.about-container section > h2 {
+  margin-top: 50px;
+  margin-bottom: 28px;
+  color: #355e52;
+}
+
+/* WAN NOWでできることの見出し枠 */
+.about-feature-heading {
+  background: linear-gradient(135deg, #ffffff, #f2f7f4);
+  border: 1px solid #d5e2de;
+  border-left: 5px solid #78988a;
+  border-radius: 12px;
+  padding: 18px 24px;
+  margin: 50px 0 28px;
+  box-shadow: 0 3px 10px rgba(53, 94, 82, 0.06);
+}
+
+.about-feature-heading h2 {
+  color: #355e52;
+  font-size: 22px;
+  margin: 0;
+}
+
+/* 見出し枠の横幅を文字に合わせる */
+.about-feature-heading {
+  display: inline-block;
+  width: auto;
+  padding: 16px 28px;
+  margin: 50px 0 28px;
+}
+
+.about-feature-heading h2 {
+  white-space: nowrap;
+}
+
+/* WAN NOWでできることの見出し枠 */
+.about-feature-heading {
+  background-color: #ffffff;
+  border: none;
+  border-left: 5px solid #78988a;
+  border-radius: 12px;
+  box-shadow: none;
+}
+
+/* WAN NOWでできることの見出し */
+.about-feature-heading {
+  background-color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  box-shadow: none;
+  padding: 24px;
+  margin: 50px 0 28px;
+}
+
+.about-feature-heading h2 {
+  color: #355e52;
+  font-size: 22px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* マイページの会員情報ボタン */
+.mypage-edit-button,
+.mypage-edit-button:visited {
+  display: inline-block;
+  background-color: #368b78;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 12px 12px 12px 0;
+}
+
+.mypage-edit-button:hover {
+  background-color: #286b5d;
+  color: #ffffff;
+}
+
+.mypage-withdraw-button {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #b42318;
+  border: 1px solid #b42318;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 12px 0;
+}
+
+.mypage-withdraw-button:hover {
+  background-color: #fde8e8;
+}
+
+/* 投稿検索結果がない場合の表示 */
+.post-no-results {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 28px 24px;
+  background-color: #ffffff;
+  border: 1px solid #d5e2de;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(53, 94, 82, 0.06);
+}
+
+.post-no-results p {
+  color: #355e52;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.post-no-results span {
+  color: #78988a;
+  font-size: 14px;
+}
+
+/* 会員登録画面の入力エラーメッセージ */
+.user-form-container .error-messages {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+.user-form-container .error-messages ul {
+  margin-bottom: 20px;
+}
+
+/* グループ編集ボタン */
+.group-edit-button {
+  display: inline-block;
+  background-color: #398b78;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin: 15px 0;
+}
+
+.group-edit-button:hover {
+  background-color: #2d7565;
+  color: #ffffff;
+}
+
+/* グループ編集画面：詳細に戻るボタン */
+.group-edit-back-button {
+  display: inline-block;
+  background-color: #398b78;
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 15px 0;
+}
+
+.group-edit-back-button:hover {
+  background-color: #2d7565;
+  color: #ffffff;
 }

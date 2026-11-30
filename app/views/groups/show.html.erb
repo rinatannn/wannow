@@ -5,6 +5,10 @@
     <h1><%= @group.name %></h1>
     <p class="group-show-description"><%= @group.description %></p>
 
+    <% if authenticated? && (Current.user.admin? || @group.user_id == Current.user.id) %>
+      <%= link_to "グループを編集する", edit_group_path(@group), class: "group-edit-button" %>
+    <% end %>
+
     <hr>
 
     <div class="group-show-membership">

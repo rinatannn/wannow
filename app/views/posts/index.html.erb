@@ -32,7 +32,7 @@
   <% end %>
 <% else %>
   <% if params[:keyword].present? %>
-    <p>検索条件に一致する投稿がありません。</p>
+    <div class="post-no-results"><p>🐾 検索条件に一致する投稿がありません。</p><span>キーワードを変えて、もう一度探してみてください。</span></div>
   <% else %>
     <p>まだ投稿がありません。</p>
   <% end %>
